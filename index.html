@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071c34"><title>蓝桥杯单片机省赛培训</title><link rel="icon" href="assets/icons/chip.svg"><style>
+*{box-sizing:border-box}html{scroll-padding-top:90px}body{margin:0;background:#f1f5f8;color:#132a42;font:16px/1.65 "Microsoft YaHei UI","PingFang SC",sans-serif}button,a{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #129da9;outline-offset:4px}[hidden]{display:none!important}.wrap{width:min(1280px,90%);margin:auto}.top{position:fixed;inset:0 0 auto;z-index:10;color:#15304b;transition:background .2s,box-shadow .2s;background:#f2f6f9e8}.is-home .top{color:#fff;background:transparent}.top.glass,body.is-home .top.glass{backdrop-filter:blur(18px);background:#e9f2f4ef;color:#15304b;box-shadow:0 2px 20px #061b3212}.bar{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid #829dbb42}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.04em}.brand img{width:37px}.links{display:flex;gap:24px;align-items:center}.links a{position:relative;padding:10px 0;font-size:14px}.links a[aria-current]{font-weight:750}.links a[aria-current]:after,.links a:hover:after{content:"";position:absolute;height:3px;bottom:2px;left:0;right:0;background:#16c3bc;border-radius:3px}.menu{display:none;background:transparent;color:inherit;border:1px solid #7892a5;border-radius:8px;padding:5px 13px}.hero{background:radial-gradient(ellipse at 85% 64%,#15546c88,transparent 40%),linear-gradient(112deg,#07192e 14%,#0a2645 74%,#0b324c);color:#fff;position:relative;isolation:isolate;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#86d9ff0c 1px,transparent 1px),linear-gradient(90deg,#86d9ff0c 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(90deg,transparent,#000)}.heroGrid{padding:135px 0 68px;min-height:min(78vh,780px);display:grid;grid-template-columns:1.02fr 1fr;align-items:center;gap:10px}.eyebrow,.mono,.num{font-family:Consolas,"Microsoft YaHei",monospace}.eyebrow{letter-spacing:.14em;font-size:13px;color:#167678;font-weight:700}.hero .eyebrow{color:#74ebe0}.eyebrow:before{content:"";display:inline-block;width:30px;height:2px;vertical-align:middle;margin-right:12px;background:currentColor}.hero h1{font-size:clamp(46px,5.3vw,85px);line-height:1.16;letter-spacing:-.05em;margin:22px 0}.hero h1 span{display:block;color:#88e1e2}.brandline{font-size:14px;color:#cadbe7;max-width:560px}.intro{max-width:500px;color:#c4d7e7;font-size:17px}.features{display:flex;flex-wrap:wrap;gap:8px 16px;margin:23px 0 28px;color:#d5efef;font-size:14px}.features span:before{content:"";display:inline-block;height:6px;width:6px;background:#65d9cd;transform:rotate(45deg);margin:0 8px 2px 0}.cta{display:flex;gap:12px;flex-wrap:wrap}.cta a{padding:11px 22px;border:1px solid #7490a5;border-radius:8px;font-weight:650}.cta a:first-child{color:#062e38;background:#80e0da;border-color:#80e0da}.cta a:hover{filter:brightness(1.1);transform:translateY(-2px)}button:active,.cta a:active{transform:scale(.98)}.boardFig{position:relative;margin:0;text-align:center}.boardFig:before{content:"";position:absolute;inset:16% 0 12%;border:1px dashed #72bec54a;border-radius:50%;transform:rotate(-16deg)}.boardFig img{position:relative;width:100%;filter:drop-shadow(4px 27px 18px #01102199);animation:float 6s ease-in-out infinite}.boardFig figcaption{color:#9cc5ce;font-size:13px;letter-spacing:.08em;margin-top:16px}.stats{background:white;border-bottom:1px solid #dce4e9}.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);padding:30px 0}.stat{padding:0 14%;border-left:1px solid #d8e1e8}.stat:first-child{border:0}.stat b{font:600 clamp(30px,4vw,53px)/1 Consolas,monospace;color:#123d5c}.stat span{display:block;color:#50657a;font-size:14px;margin-top:5px}.page{min-height:calc(100vh - 75px);padding:116px 0 48px}.page h1{margin:6px 0 24px;line-height:1.25;font-size:clamp(32px,4vw,56px);letter-spacing:-.045em}.panel{background:#fff;border:1px solid #d6e2e8;border-radius:16px;padding:24px;box-shadow:0 7px 20px #16345406}.rows{display:grid;gap:10px}.module{border-radius:12px;background:white;border:1px solid #d9e3ea;overflow:hidden}.module summary{display:flex;align-items:center;gap:18px;cursor:pointer;padding:16px 22px;list-style:none}.module summary::-webkit-details-marker{display:none}.num{font-size:19px;font-weight:700;color:var(--accent);background:var(--tint);padding:7px 11px;border-radius:6px}.module strong{font-size:19px}.module small{color:#52667a;font-size:14px}.module summary:after{content:"+";margin-left:auto;color:var(--accent);font-size:24px}.module[open] summary:after{content:"−"}.detail{display:grid;grid-template-columns:1fr auto;align-items:center;gap:22px;padding:4px 24px 18px}.detail p{margin:8px 0}.tag{background:var(--tint);color:var(--accent);border-radius:4px;padding:2px 6px;font-weight:650}.detail img,.resource img{width:155px;border-radius:8px}.module[open] .detail,.view.enter{animation:rise .32s ease-out}.module.closing .detail{animation:rise .16s ease-in reverse both}.scheduleGrid{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;align-items:start}h2{line-height:1.35;margin:0 0 14px;font-size:22px}.timeline{display:grid;gap:4px;border-left:2px solid #cbdde3;margin-left:7px;padding-left:15px}.week{position:relative;display:grid;grid-template-columns:.8fr 1.35fr 1fr .6fr;align-items:center;text-align:left;gap:4px;background:transparent;border:0;border-radius:7px;padding:9px;color:#263e50;font-size:14px}.week:before{content:"";position:absolute;left:-21px;width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px white}.week[aria-pressed=true],.week:hover{background:var(--tint)}.week b{color:var(--accent)}.weekInfo{border-top:1px solid #dce5e9;padding:14px 0 0;margin-bottom:0}.chart{display:block;width:min(230px,90%);margin:auto;overflow:visible}.arc{transition:stroke-width .15s;cursor:pointer;animation:draw .75s ease-out}.arc.hot{stroke-width:6.6}.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px}.legend button{background:#f3f7f9;border:1px solid transparent;padding:7px 5px;border-radius:7px;color:#28435a}.legend button[aria-pressed=true]{border-color:var(--accent)}.dot{width:9px;height:9px;border-radius:50%;display:inline-block;background:var(--accent);margin-right:6px}.chartInfo{text-align:center;color:#245771;min-height:1.65em}.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin:42px 0}.phase{position:relative;padding:28px;background:linear-gradient(145deg,#fff,#eaf4f7);border-top:4px solid var(--accent)}.phase+.phase:before{content:"→";position:absolute;left:-28px;top:48%;color:#528891}.phase .num{display:inline-block;margin-bottom:42px}.phase p,.resource p{color:#52677a}.resources{display:grid;grid-template-columns:1.1fr 1fr;gap:15px}.resource{transition:box-shadow .2s,transform .2s}.resource:hover{box-shadow:0 8px 24px #19364e14;transform:translateY(-2px)}.resource img{float:right;margin:0 0 8px 15px;width:100px}.resource:first-child{background:#123850;color:white}.resource:first-child p{color:#d3e1e7}.resource a{text-decoration:underline}.foot{padding:20px 0;color:#607284;font-size:13px}.foot .wrap{display:flex;gap:15px;justify-content:space-between}.stagger>*{animation:rise .5s backwards}.stagger>:nth-child(2){animation-delay:.06s}.stagger>:nth-child(n+3){animation-delay:.12s}@keyframes rise{from{opacity:0;transform:translateY(8px)}}@keyframes float{50%{transform:translateY(-6px)}}@keyframes draw{from{stroke-dasharray:0 100}}
+@media(max-width:850px){.links{gap:14px}.scheduleGrid{grid-template-columns:1fr 1fr}.legend{grid-template-columns:1fr}.panel{padding:18px}.flow{gap:22px}.phase+.phase:before{left:-20px}.heroGrid{grid-template-columns:1.1fr 1fr}}
+@media(max-width:720px){.bar{height:64px}.menu{display:block}.links{display:none;position:absolute;top:62px;left:5%;right:5%;padding:12px 16px;background:#102f46;color:white;border-radius:10px;box-shadow:0 8px 22px #081b3030}.links.open{display:grid;gap:0}.links a{padding:10px}.links a[aria-current]:after{right:auto;width:2px;height:50%;left:0;bottom:25%}.heroGrid{padding:94px 0 34px;grid-template-columns:1fr}.boardFig{width:min(84%,440px);margin:18px auto 0}.hero h1{margin:14px 0}.stats .wrap{padding:20px 0}.stat{padding:0 12%}.page{padding:91px 0 32px}.scheduleGrid,.flow,.resources{grid-template-columns:1fr}.legend{grid-template-columns:1fr 1fr}.flow{margin:24px 0;gap:24px}.phase .num{margin-bottom:15px}.phase+.phase:before{content:"↓";top:-25px;left:50%}.module summary{gap:10px;padding:14px;flex-wrap:wrap}.module small{order:4;width:100%;padding-left:51px}.detail{grid-template-columns:1fr;padding:0 14px 18px}.foot .wrap{flex-wrap:wrap}.brandline{font-size:13px}.week{padding:10px 4px}.cta a{padding:10px 15px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;transition-duration:.001ms!important;animation-iteration-count:1!important}}
+
+.home-support {
+  display: grid;
+  gap: 24px;
+  padding-block: 34px 24px;
+}
+.home-support__section {
+  background: #f7fbff;
+  border: 1px solid #d8e5ef;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px #193b6410;
+}
+.home-support__section > h2 {
+  margin: 0;
+  padding: 15px 24px;
+  color: #f3faff;
+  background: radial-gradient(ellipse at 85% 120%, #2b649d, transparent 63%),
+    linear-gradient(105deg, #091e38, #133e69);
+  font-size: clamp(19px, 2vw, 24px);
+  letter-spacing: .04em;
+}
+.home-support__grid {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 17px;
+  list-style: none;
+}
+.home-support__grid--materials { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.home-support__grid--services { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.home-support__card {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  justify-items: center;
+  align-items: start;
+  gap: 10px;
+  min-width: 0;
+  padding: 16px 8px 14px;
+  border: 1px solid #dae8f3;
+  border-radius: 12px;
+  background: linear-gradient(160deg, #fff 52%, #edf6fd);
+  box-shadow: 0 3px 10px #153c6610;
+  text-align: center;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.home-support__card:hover {
+  transform: translateY(-3px);
+  border-color: #a4c9eb;
+  box-shadow: 0 8px 18px #153c6620;
+}
+.home-support__icon {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border: 1px solid #cee5f7;
+  border-radius: 14px;
+  color: #216eae;
+  background: linear-gradient(135deg, #effaff, #dbeafa);
+}
+.home-support__icon svg {
+  width: 33px;
+  height: 33px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.home-support__card h3 {
+  width: min(100%, 9em);
+  margin: 0;
+  padding: 4px 6px;
+  border-radius: 999px;
+  color: #fff;
+  background: linear-gradient(110deg, #184d8a, #2166a9);
+  font-size: 14px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.home-support__card p {
+  margin: 0;
+  color: #3d566c;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1000px) {
+  .home-support__grid--materials { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .home-support__grid--services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 570px) {
+  .home-support { gap: 18px; padding-top: 24px; }
+  .home-support__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; padding: 11px; }
+  .home-support__section > h2 { padding-inline: 16px; }
+}
+@media (max-width: 300px) {
+  .home-support__grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-support__card:hover { transform: none; }
+}
+</style></head><body class="is-home">
+<header class="top"><div class="wrap bar"><a class="brand" href="#home"><img alt="" src="assets/icons/chip.svg">大学生陪跑计划</a><button class="menu" aria-expanded="false" aria-controls="nav">菜单</button><nav id="nav" class="links" aria-label="主导航"><a href="#home">首页</a><a href="#curriculum">课程体系</a><a href="#schedule">课程安排</a><a href="#practice">练习计划</a><a href="#competition">历年真题与竞赛</a></nav></div></header>
+<main><section class="view" data-page="home"><div class="hero"><div class="wrap heroGrid"><div class="stagger"><div class="eyebrow">MCU TRAINING</div><h1>蓝桥杯单片机<span>省赛培训</span></h1><p class="brandline">曲阜师范大学大学生陪跑计划——蓝桥杯电子赛单片机赛事培训指导</p><p class="intro">围绕单片机基础、外设应用、综合项目与历年真题，构建系统化的竞赛培训体系。</p><div class="features"><span>夯实基础</span><span>掌握外设</span><span>项目实战</span><span>真题冲刺</span></div><div class="cta"><a href="#curriculum">查看课程体系</a><a href="#schedule">查看课程安排</a></div></div><figure class="boardFig"><img src="assets/images/board.png" alt="单片机教学开发板立体示意，包含主控芯片、数码管、LED 与按键阵列"><figcaption class="mono">8051 MCU　/　教学开发板示意</figcaption></figure></div></div><div class="stats"><div class="wrap"><div class="stat"><b>06</b><span>课程模块</span></div><div class="stat"><b>11</b><span>教学周</span></div><div class="stat"><b>20</b><span>课程次数</span></div></div></div>
+<div class="wrap home-support">
+  <section class="home-support__section" aria-labelledby="home-support-materials">
+    <h2 id="home-support-materials">配套学习资料</h2>
+    <ul class="home-support__grid home-support__grid--materials">
+      <li class="home-support__card">
+        <span class="home-support__icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 5h32v23H4z M14 35h12m-6-7v7m-3-23 9 4-9 5z"/></svg></span>
+        <h3>课程课件</h3>
+        <p>系统讲义</p>
+      </li>
+      <li class="home-support__card">
+        <span class="home-support__icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 6h32v28H4z M4 12h32m-21 7-5 5 5 5m10-10 5 5-5 5m-3-11-4 12"/></svg></span>
+        <h3>模块代码</h3>
+        <p>标准例程</p>
+      </li>
+      <li class="home-support__card">
+        <span class="home-support__icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 4h14l7 7v25H10z M24 4v8h7M15 18l2 2 3-4m2 3h4m-11 8 2 2 3-4m2 3h4"/></svg></span>
+        <h3>历年真题</h3>
+        <p>真题与解析</p>
+      </li>
+      <li class="home-support__card">
+        <span class="home-support__icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 11c-5-4-10-5-16-4v24c6-1 11 0 16 4 5-4 10-5 16-4V7c-6-1-11 0-16 4v24M9 15c3 0 5 1 7 2m-7 4c3 0 5 1 7 2m8-6c2-1 4-2 7-2m-7 8c2-1 4-2 7-2"/></svg></span>
+        <h3>备赛宝典</h3>
+        <p>知识点汇总</p>
+      </li>
+      <li class="home-support__card">
+        <span class="home-support__icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 8h28v27H6z M6 15h28M13 5v6m14-6v6m-14 14 5 5 9-10"/></svg></span>
+        <h3>考前注意事项</h3>
+        <p>考试流程与规范</p>
+      </li>
+      <li class="home-support__card">
+        <span class="home-support__icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 5v30h31M11 29v-6m7 6v-9m7 9V15m7 14V10M11 17l7-4 6 1 9-8m-6 0h6v6"/></svg></span>
+        <h3>高分技巧</h3>
+        <p>得分策略与经验</p>
+      </li>
+    </ul>
+  </section>
+  <section class="home-support__section" aria-labelledby="home-support-services">
+    <h2 id="home-support-services">1v1专属服务</h2>
+    <ul class="home-support__grid home-support__grid--services">
+      <li class="home-support__card">
+        <span class="home-support__icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 22v-4a14 14 0 0 1 28 0v4M7 21h4v8H7c-2 0-3-2-3-4s1-4 3-4zm26 0h-4v8h4c2 0 3-2 3-4s-1-4-3-4z M13 14h14v8h-8l-4 4v-4h-2z M30 30c0 4-4 5-9 5"/></svg></span>
+        <h3>线上答疑</h3>
+        <p>及时解决学习问题</p>
+      </li>
+      <li class="home-support__card">
+        <span class="home-support__icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 5h21v9m0 13v8H8z M5 10h6m-6 7h6m-6 7h6m2-11h10m-10 6h5m-5 6h3m5 3 1-5 12-12 4 4-12 12z"/></svg></span>
+        <h3>习题指导</h3>
+        <p>典型题目解析与训练</p>
+      </li>
+      <li class="home-support__card">
+        <span class="home-support__icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M23 32H5V6h30v14M5 12h30m-22 6-4 4 4 4m6-8 4 4-4 4M32 30l5 5 M34 26a6 6 0 1 1-12 0 6 6 0 1 1 12 0"/></svg></span>
+        <h3>代码诊断</h3>
+        <p>定位错误与问题分析</p>
+      </li>
+      <li class="home-support__card">
+        <span class="home-support__icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M21 31H4V6h30v8M4 12h30m-22 5-4 4 4 4m6-8 4 4-4 4 M29 17h4l1 3 3 1 2 3-2 2v2l2 2-2 3-3 1-1 3h-4l-1-3-3-1-2-3 2-2v-2l-2-2 2-3 3-1z M34 27a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg></span>
+        <h3>代码优化</h3>
+        <p>提升程序结构与性能</p>
+      </li>
+    </ul>
+  </section>
+</div>
+</section>
+<section hidden class="view page wrap" data-page="curriculum"><div class="eyebrow">CURRICULUM</div><h1>六大课程体系</h1><div class="rows"><details class="module" style="--accent:#245fa1;--tint:#eaf3fc"><summary><span class="num">01</span><strong>基础入门</strong><small>从工程创建到程序下载</small></summary><div class="detail"><div><p><span class="tag">开发环境搭建</span>：Keil 5 安装与配置、STC-ISP 下载与烧录、工程创建与管理。</p><p><span class="tag">单片机基础</span>：单片机结构、I/O 口、时钟与复位、程序下载流程。</p><p><span class="tag">C 语言速成</span>：变量、运算、条件判断、循环、函数。</p><p><span class="tag">程序框架</span>：工程结构设计、模块化思想、常用头文件。</p></div><img src="assets/images/mcu.png" alt="单片机主控芯片示意"></div></details>
+<details class="module" style="--accent:#a65316;--tint:#fff1df"><summary><span class="num">02</span><strong>基础模块</strong><small>用显示、按键和中断建立交互</small></summary><div class="detail"><div><p><span class="tag">LED 模块</span>：点亮、闪烁、流水灯、呼吸灯、状态指示。</p><p><span class="tag">数码管模块</span>：静态/动态显示、位选驱动、显示刷新。</p><p><span class="tag">按键模块</span>：独立按键、矩阵按键、按键消抖、长按/短按识别。</p><p><span class="tag">定时器模块</span>：定时中断、延时函数、定时计数、PWM 输出。</p><p><span class="tag">蜂鸣器/继电器</span>：声音播放、报警提示、驱动控制与应用。</p></div><img src="assets/images/keys.png" alt="按键阵列示意"></div></details>
+<details class="module" style="--accent:#76449f;--tint:#f3eaf9"><summary><span class="num">03</span><strong>外设模块</strong><small>采集、通信与掉电存储</small></summary><div class="detail"><div><p><span class="tag">DS1302</span>：时钟芯片，时间读取/设置、校准与掉电保持。</p><p><span class="tag">DS18B20</span>：温度传感器，单总线通信、温度采集与显示。</p><p><span class="tag">PCF8591</span>：A/D 与 D/A 转换、光照/电压采集、模拟量输出。</p><p><span class="tag">AT24C02</span>：EEPROM 存储器，I2C 通信、参数保存与掉电存储。</p><p><span class="tag">NE555</span>：频率测量与信号产生、脉冲计数、频率计算与显示。</p><p><span class="tag">超声波测距</span>：测距原理、触发与回波、距离计算与滤波处理。</p><p><span class="tag">UART 串口</span>：串口通信协议、数据收发、上位机交互与调试。</p></div></div></details>
+<details class="module" style="--accent:#247950;--tint:#e4f5ec"><summary><span class="num">04</span><strong>综合应用</strong><small>将多个模块组织成完整项目</small></summary><div class="detail"><div><p><span class="tag">程序架构</span>：分层设计、功能封装、头文件与模块组织。</p><p><span class="tag">界面设计</span>：菜单切换、参数设置、状态显示与用户交互。</p><p><span class="tag">多模块联动</span>：按键 + 显示 + 传感器 + 存储的综合项目设计。</p><p><span class="tag">数据处理</span>：数据采集、滤波处理、参数保存与异常处理。</p></div></div></details>
+<details class="module" style="--accent:#b13e50;--tint:#fcecef"><summary><span class="num">05</span><strong>真题强化</strong><small>拆解赛题与训练解题技巧</small></summary><div class="detail"><div><p><span class="tag">历年省赛真题解析</span>：典型赛题逐题讲解、功能拆解与实现思路。</p><p><span class="tag">客观题专项训练</span>：单片机基础、数字电路、传感器与通信知识。</p><p><span class="tag">编程技巧提升</span>：常见易错点、关键代码、时间分配与得分策略。</p><p><span class="tag">典型综合题训练</span>：多模块联合、复杂逻辑与功能扩展设计。</p></div></div></details>
+<details class="module" style="--accent:#2367a0;--tint:#e7f2fd"><summary><span class="num">06</span><strong>考前冲刺</strong><small>模拟测试与针对性复盘</small></summary><div class="detail"><div><p><span class="tag">全真模拟测试</span>：按照省赛要求进行仿真/实战模拟（多次）。</p><p><span class="tag">试卷讲评</span>：功能完整性、代码规范性与评分要点分析。</p><p><span class="tag">查漏补缺</span>：知识点梳理、易错总结与巩固练习。</p><p><span class="tag">冲刺指导</span>：考场流程、时间分配、注意事项与应试技巧。</p></div></div></details>
+</div></section>
+<section hidden class="view page wrap" data-page="schedule"><div class="eyebrow">SCHEDULE</div><h1>11周课程时间安排</h1><div class="scheduleGrid"><section class="panel"><h2>教学时间轴</h2><div class="timeline"><button class="week" style="--accent:#245fa1;--tint:#eaf3fc"><strong>第1周</strong><span class="mono">1.25—1.31</span><b>基础入门</b><span>1次</span></button><button class="week" style="--accent:#a65316;--tint:#fff1df"><strong>第2周</strong><span class="mono">2.01—2.07</span><b>基础模块</b><span>1次</span></button><button class="week" style="--accent:#a65316;--tint:#fff1df"><strong>第3周</strong><span class="mono">2.08—2.14</span><b>基础模块</b><span>2次</span></button><button class="week" style="--accent:#76449f;--tint:#f3eaf9"><strong>第4周</strong><span class="mono">2.15—2.21</span><b>外设模块</b><span>2次</span></button><button class="week" style="--accent:#76449f;--tint:#f3eaf9"><strong>第5周</strong><span class="mono">2.22—2.28</span><b>外设模块</b><span>2次</span></button><button class="week" style="--accent:#76449f;--tint:#f3eaf9"><strong>第6周</strong><span class="mono">3.01—3.07</span><b>外设模块</b><span>2次</span></button><button class="week" style="--accent:#247950;--tint:#e4f5ec"><strong>第7周</strong><span class="mono">3.08—3.14</span><b>综合应用</b><span>2次</span></button><button class="week" style="--accent:#b13e50;--tint:#fcecef"><strong>第8周</strong><span class="mono">3.15—3.21</span><b>真题强化</b><span>1次</span></button><button class="week" style="--accent:#b13e50;--tint:#fcecef"><strong>第9周</strong><span class="mono">3.22—3.28</span><b>真题强化</b><span>2次</span></button><button class="week" style="--accent:#2367a0;--tint:#e7f2fd"><strong>第10周</strong><span class="mono">3.29—4.04</span><b>考前冲刺</b><span>2次</span></button><button class="week" style="--accent:#2367a0;--tint:#e7f2fd"><strong>第11周</strong><span class="mono">4.05—4.11</span><b>考前冲刺</b><span>3次</span></button></div><p class="weekInfo" aria-live="polite"></p></section><section class="panel"><h2>课程模块占比</h2><svg class="chart" viewBox="0 0 50 50" role="img" aria-label="20次课程的模块分布，下方可选择模块"><circle class="arc" cx="25" cy="25" r="18" pathLength="100" fill="none" stroke="#245fa1" stroke-width="5.5" stroke-dasharray="4.58 95.42" stroke-dashoffset="0" transform="rotate(-90 25 25)"><title>基础入门 · 1次 · 5%</title></circle><circle class="arc" cx="25" cy="25" r="18" pathLength="100" fill="none" stroke="#a65316" stroke-width="5.5" stroke-dasharray="14.58 85.42" stroke-dashoffset="-5" transform="rotate(-90 25 25)"><title>基础模块 · 3次 · 15%</title></circle><circle class="arc" cx="25" cy="25" r="18" pathLength="100" fill="none" stroke="#76449f" stroke-width="5.5" stroke-dasharray="29.58 70.42" stroke-dashoffset="-20" transform="rotate(-90 25 25)"><title>外设模块 · 6次 · 30%</title></circle><circle class="arc" cx="25" cy="25" r="18" pathLength="100" fill="none" stroke="#247950" stroke-width="5.5" stroke-dasharray="9.58 90.42" stroke-dashoffset="-50" transform="rotate(-90 25 25)"><title>综合应用 · 2次 · 10%</title></circle><circle class="arc" cx="25" cy="25" r="18" pathLength="100" fill="none" stroke="#b13e50" stroke-width="5.5" stroke-dasharray="14.58 85.42" stroke-dashoffset="-60" transform="rotate(-90 25 25)"><title>真题强化 · 3次 · 15%</title></circle><circle class="arc" cx="25" cy="25" r="18" pathLength="100" fill="none" stroke="#2367a0" stroke-width="5.5" stroke-dasharray="24.58 75.42" stroke-dashoffset="-75" transform="rotate(-90 25 25)"><title>考前冲刺 · 5次 · 25%</title></circle><text x="25" y="25" text-anchor="middle" font-size="6" fill="#183950" font-weight="700">20次</text><text x="25" y="31" text-anchor="middle" font-size="3" fill="#526779">总课程</text></svg><p class="chartInfo" aria-live="polite"></p><div class="legend"><button style="--accent:#245fa1;--tint:#eaf3fc" data-label="基础入门 · 1次 · 5%" aria-label="基础入门 · 1次 · 5%"><i class="dot"></i>基础入门 5%</button><button style="--accent:#a65316;--tint:#fff1df" data-label="基础模块 · 3次 · 15%" aria-label="基础模块 · 3次 · 15%"><i class="dot"></i>基础模块 15%</button><button style="--accent:#76449f;--tint:#f3eaf9" data-label="外设模块 · 6次 · 30%" aria-label="外设模块 · 6次 · 30%"><i class="dot"></i>外设模块 30%</button><button style="--accent:#247950;--tint:#e4f5ec" data-label="综合应用 · 2次 · 10%" aria-label="综合应用 · 2次 · 10%"><i class="dot"></i>综合应用 10%</button><button style="--accent:#b13e50;--tint:#fcecef" data-label="真题强化 · 3次 · 15%" aria-label="真题强化 · 3次 · 15%"><i class="dot"></i>真题强化 15%</button><button style="--accent:#2367a0;--tint:#e7f2fd" data-label="考前冲刺 · 5次 · 25%" aria-label="考前冲刺 · 5次 · 25%"><i class="dot"></i>考前冲刺 25%</button></div></section></div></section>
+<section hidden class="view page wrap" data-page="practice"><div class="eyebrow">PRACTICE</div><h1>课程练习与刷题计划</h1><div class="flow"><article class="phase panel" style="--accent:#245fa1;--tint:#eaf3fc"><span class="num">01</span><h2>随堂练习</h2><p>知识点讲解后配套练习，课堂穿插做题。</p></article><article class="phase panel" style="--accent:#247950;--tint:#e4f5ec"><span class="num">02</span><h2>专项刷题</h2><p>外设课程结束后，开展系统刷题与历年真题训练。</p></article><article class="phase panel" style="--accent:#a65316;--tint:#fff1df"><span class="num">03</span><h2>考前冲刺</h2><p>模拟实战、错题复盘、查漏补缺。</p></article></div></section>
+<section hidden class="view page wrap" data-page="competition"><div class="eyebrow">COMPETITION</div><h1>历年真题与竞赛</h1><div class="resources"><article class="panel resource"><h2>历年省赛真题解析</h2><p>逐项拆解题面要求，梳理输入、显示、控制与评分点。</p></article><article class="panel resource"><img src="assets/images/mcu.png" alt="开发板主控芯片局部示意"><h2>典型综合赛题</h2><p>围绕按键、显示、传感器和存储，练习多模块联合调试。</p></article><article class="panel resource"><h2>单片机竞赛考查方向</h2><p>回顾课程中的单片机基础、数字电路、传感器与通信知识。</p></article><article class="panel resource"><h2>编程技巧与赛题训练</h2><p>从模块初始化到功能联调，练习时间分配与边界条件检查。</p></article></div><p>真题 PDF、图片及配套资料待补充。</p></section></main><footer class="foot"><div class="wrap"><span>曲阜师范大学大学生陪跑计划</span><span>蓝桥杯电子赛 · 单片机赛事培训指导</span></div></footer>
+<script>const pages = [...document.querySelectorAll('.view')];
+const nav = document.querySelector('#nav');
+const menu = document.querySelector('.menu');
+const topBar = document.querySelector('.top');
+function closeMenu() {
+  nav.classList.remove('open');
+  menu.setAttribute('aria-expanded','false');
+}
+menu.addEventListener('click', () => {
+  menu.setAttribute('aria-expanded',nav.classList.toggle('open'));
+});
+document.addEventListener('keydown', e => {
+  if(e.key==='Escape' && nav.classList.contains('open')) {closeMenu(); menu.focus();}
+});
+function route(focusHeading=false) {
+  const name = pages.some(p=>p.dataset.page===location.hash.slice(1)) ? location.hash.slice(1) : 'home';
+  for(const p of pages){
+    p.hidden=p.dataset.page!==name;
+    p.classList.toggle('enter',!p.hidden);
+  }
+  nav.querySelectorAll('a').forEach(a=>{
+    if(a.hash==='#'+name) a.setAttribute('aria-current','page');
+    else a.removeAttribute('aria-current');
+  });
+  document.body.classList.toggle('is-home',name==='home');
+  const heading=document.querySelector('.view:not([hidden]) h1');
+  document.title=heading.textContent+' · 大学生陪跑计划';
+  closeMenu();
+  if(focusHeading){heading.tabIndex=-1;heading.focus({preventScroll:true});}
+  window.scrollTo(0,0);
+  topBar.classList.remove('glass');
+}
+if('scrollRestoration' in history) history.scrollRestoration='manual';
+window.addEventListener('hashchange',()=>route(true));
+document.addEventListener('click',e=>{
+  const link=e.target.closest('a[href^="#"]');
+  if(link && link.hash===location.hash){e.preventDefault();route(true);}
+});
+window.addEventListener('scroll',()=>topBar.classList.toggle('glass',scrollY>8),{passive:true});
+document.querySelectorAll('.module summary').forEach(summary=>{
+  summary.addEventListener('click',e=>{
+    const module=summary.parentElement;
+    if(!module.open || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    e.preventDefault();
+    if(module.classList.contains('closing'))return;
+    module.classList.add('closing');
+    setTimeout(()=>{module.open=false;module.classList.remove('closing');},160);
+  });
+});
+const weeks=[...document.querySelectorAll('.week')];
+function selectWeek(button) {
+  weeks.forEach(w=>w.setAttribute('aria-pressed',w===button));
+  document.querySelector('.weekInfo').textContent=[...button.children].map(el=>el.textContent).join('　·　');
+}
+weeks.forEach(w=>w.onclick=()=>selectWeek(w)); selectWeek(weeks[0]);
+const segments=[...document.querySelectorAll('.arc')];
+const legend=[...document.querySelectorAll('.legend button')];
+let pinned=null;
+function showModule(i) {
+  segments.forEach((s,j)=>s.classList.toggle('hot',i===j));
+  legend.forEach((b,j)=>b.setAttribute('aria-pressed',j===pinned));
+  document.querySelector('.chartInfo').textContent=i===null?'选择模块查看次数与占比':legend[i].dataset.label;
+}
+function pinModule(i){pinned=i;showModule(i);}
+legend.forEach((b,i)=>{
+  for(const target of [b,segments[i]]) {
+    target.addEventListener('pointerenter',()=>showModule(i));
+    target.addEventListener('pointerleave',()=>showModule(pinned));
+    target.addEventListener('focus',()=>showModule(i));
+    target.addEventListener('blur',()=>showModule(pinned));
+    target.addEventListener('click',()=>pinModule(i));
+  }
+});showModule(null);
+// 将真实资料放入 assets/materials，然后按 README 的字段加入列表。
+const materials = [];
+for(const item of materials){
+  const host=document.querySelectorAll('.resource')[item.topic];
+  if(!host) continue;
+  const a=document.createElement('a');a.href=item.file;a.textContent=item.title;a.download='';
+  const row=document.createElement('p');row.append(a);host.append(row);
+}
+route();</script></body></html>
